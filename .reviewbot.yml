@@ -1,0 +1,4 @@
+# Reglages de ReviewBot pour ce depot
+llm: true
+exclude:
+  - src/main/java/secrets/
